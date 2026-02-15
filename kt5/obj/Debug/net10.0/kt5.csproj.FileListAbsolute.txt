@@ -1,0 +1,14 @@
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\kt5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\kt5.AssemblyInfoInputs.cache
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\kt5.AssemblyInfo.cs
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\kt5.csproj.CoreCompileInputs.cache
+C:\Users\timof\source\repos\kt5\kt5\bin\Debug\net10.0\kt5.exe
+C:\Users\timof\source\repos\kt5\kt5\bin\Debug\net10.0\kt5.deps.json
+C:\Users\timof\source\repos\kt5\kt5\bin\Debug\net10.0\kt5.runtimeconfig.json
+C:\Users\timof\source\repos\kt5\kt5\bin\Debug\net10.0\kt5.dll
+C:\Users\timof\source\repos\kt5\kt5\bin\Debug\net10.0\kt5.pdb
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\kt5.dll
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\refint\kt5.dll
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\kt5.pdb
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\kt5.genruntimeconfig.cache
+C:\Users\timof\source\repos\kt5\kt5\obj\Debug\net10.0\ref\kt5.dll
